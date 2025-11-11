@@ -40,3 +40,4 @@ ENV RUST_LOG=info
 
 # Run the application
 CMD ["/app/project"]
+
